@@ -254,18 +254,10 @@ Keep the Ollama server running while using the application.
 
 ### 1. Clone the repository
 
-Replace the placeholder with your repository's actual Git URL:
 
 ``` bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd langchain_basic
-```
-
-For example, if the repository is hosted on GitHub:
-
-``` bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/<YOUR_REPOSITORY>.git
-cd <YOUR_REPOSITORY>
+git clone https://github.com/sanskar-git29/YouTube-AI-Assistant-.git
+cd  YouTube-AI-Assistant-
 ```
 
 ### 2. Create the virtual environment
